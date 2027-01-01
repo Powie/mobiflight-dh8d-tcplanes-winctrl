@@ -1,0 +1,1924 @@
+{
+  "Name": "DH8D MCDU",
+  "ConfigFiles": [
+    {
+      "Label": "MCDU",
+      "FileName": null,
+      "ReferenceOnly": false,
+      "EmbedContent": true,
+      "ConfigItems": [
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_l1) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_L1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_l1) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_l1) } (L:DH8D_P_FMS1_LSK_L1) abs -1 * (>L:DH8D_P_FMS1_LSK_L1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 1"
+          },
+          "GUID": "570f50a1-1f19-5558-8121-2df1af2df5f4",
+          "Active": true,
+          "Name": "LSK 1L = FMS LSK_L1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_r1) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_R1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_r1) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_r1) } (L:DH8D_P_FMS1_LSK_R1) abs -1 * (>L:DH8D_P_FMS1_LSK_R1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 7"
+          },
+          "GUID": "50d51313-7224-5576-96ed-130231b49ddc",
+          "Active": true,
+          "Name": "LSK 1R = FMS LSK_R1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_l2) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_L2)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_l2) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_l2) } (L:DH8D_P_FMS1_LSK_L2) abs -1 * (>L:DH8D_P_FMS1_LSK_L2)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 2"
+          },
+          "GUID": "87b10dc7-daa2-50cd-a150-6f536752c7af",
+          "Active": true,
+          "Name": "LSK 2L = FMS LSK_L2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_r2) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_R2)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_r2) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_r2) } (L:DH8D_P_FMS1_LSK_R2) abs -1 * (>L:DH8D_P_FMS1_LSK_R2)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 8"
+          },
+          "GUID": "27ee4a8f-6bc6-5ad8-ae27-c0e8d0304f18",
+          "Active": true,
+          "Name": "LSK 2R = FMS LSK_R2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_l3) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_L3)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_l3) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_l3) } (L:DH8D_P_FMS1_LSK_L3) abs -1 * (>L:DH8D_P_FMS1_LSK_L3)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 3"
+          },
+          "GUID": "425a02f4-ed57-5ccf-81ae-63ee0836add6",
+          "Active": true,
+          "Name": "LSK 3L = FMS LSK_L3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_r3) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_R3)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_r3) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_r3) } (L:DH8D_P_FMS1_LSK_R3) abs -1 * (>L:DH8D_P_FMS1_LSK_R3)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 9"
+          },
+          "GUID": "a96df1ae-84e9-5c2c-9ab8-7756b84a9e2d",
+          "Active": true,
+          "Name": "LSK 3R = FMS LSK_R3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_l4) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_L4)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_l4) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_l4) } (L:DH8D_P_FMS1_LSK_L4) abs -1 * (>L:DH8D_P_FMS1_LSK_L4)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 4"
+          },
+          "GUID": "0ee82f0f-2432-52b1-a50a-0350d2b69dd7",
+          "Active": true,
+          "Name": "LSK 4L = FMS LSK_L4",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_r4) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_R4)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_r4) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_r4) } (L:DH8D_P_FMS1_LSK_R4) abs -1 * (>L:DH8D_P_FMS1_LSK_R4)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 10"
+          },
+          "GUID": "a9d2051a-8998-55d4-bcc0-e3d12c6e135f",
+          "Active": true,
+          "Name": "LSK 4R = FMS LSK_R4",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_l5) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_L5)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_l5) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_l5) } (L:DH8D_P_FMS1_LSK_L5) abs -1 * (>L:DH8D_P_FMS1_LSK_L5)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 5"
+          },
+          "GUID": "6f533213-f6fa-5d30-815d-112ca4e3cbc5",
+          "Active": true,
+          "Name": "LSK 5L = FMS LSK_L5",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_lsk_r5) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LSK_R5)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_lsk_r5) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_lsk_r5) } (L:DH8D_P_FMS1_LSK_R5) abs -1 * (>L:DH8D_P_FMS1_LSK_R5)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 11"
+          },
+          "GUID": "b822b4c6-1a5a-5d32-afe2-2b6e0637d75a",
+          "Active": true,
+          "Name": "LSK 5R = FMS LSK_R5",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_dto) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_DTO)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_dto) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_dto) } (L:DH8D_P_FMS1_DTO) abs -1 * (>L:DH8D_P_FMS1_DTO)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 13"
+          },
+          "GUID": "5a1386b8-0de9-5fd5-83e3-97106c1904ce",
+          "Active": true,
+          "Name": "DIR = FMS DTO",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_nav) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_NAV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_nav) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_nav) } (L:DH8D_P_FMS1_NAV) abs -1 * (>L:DH8D_P_FMS1_NAV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 14"
+          },
+          "GUID": "4d979fea-10f1-570d-915c-0e020638fc31",
+          "Active": true,
+          "Name": "PROG = FMS NAV",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_perf) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_PERF)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_perf) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_perf) } (L:DH8D_P_FMS1_PERF) abs -1 * (>L:DH8D_P_FMS1_PERF)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 15"
+          },
+          "GUID": "744ff755-269d-5765-9368-9ddb42285ccd",
+          "Active": true,
+          "Name": "PERF = FMS PERF",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_data) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_DATA)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_data) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_data) } (L:DH8D_P_FMS1_DATA) abs -1 * (>L:DH8D_P_FMS1_DATA)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 17"
+          },
+          "GUID": "ea33a716-29d4-5786-8831-08092f8d56cb",
+          "Active": true,
+          "Name": "DATA = FMS DATA",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_fpl) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_FPL)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_fpl) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_fpl) } (L:DH8D_P_FMS1_FPL) abs -1 * (>L:DH8D_P_FMS1_FPL)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 20"
+          },
+          "GUID": "d118c813-7f71-5ec1-9e13-0bb7ce2f8060",
+          "Active": true,
+          "Name": "F-PLN = FMS FPL",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_tune) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_TUNE)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_tune) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_tune) } (L:DH8D_P_FMS1_TUNE) abs -1 * (>L:DH8D_P_FMS1_TUNE)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 21"
+          },
+          "GUID": "ce836547-179d-55e9-950f-0100fa4cfa8d",
+          "Active": true,
+          "Name": "RAD NAV = FMS TUNE",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_fuel) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_FUEL)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_fuel) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_fuel) } (L:DH8D_P_FMS1_FUEL) abs -1 * (>L:DH8D_P_FMS1_FUEL)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 22"
+          },
+          "GUID": "7f4f799a-697c-55f4-91ff-dc0b54ade5a3",
+          "Active": true,
+          "Name": "FUEL PRED = FMS FUEL",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_vnav) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_VNAV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_vnav) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_vnav) } (L:DH8D_P_FMS1_VNAV) abs -1 * (>L:DH8D_P_FMS1_VNAV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 23"
+          },
+          "GUID": "49660e6a-5f39-5360-b89a-1155d4b85357",
+          "Active": true,
+          "Name": "SEC F-PLN = FMS VNAV",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_msg) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_MSG)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_msg) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_msg) } (L:DH8D_P_FMS1_MSG) abs -1 * (>L:DH8D_P_FMS1_MSG)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 24"
+          },
+          "GUID": "26cfa3fe-560f-500c-8195-89e4f025d899",
+          "Active": true,
+          "Name": "ATC COMM = FMS MSG",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_menu) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_MENU)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_menu) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_menu) } (L:DH8D_P_FMS1_MENU) abs -1 * (>L:DH8D_P_FMS1_MENU)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 25"
+          },
+          "GUID": "9a9a7bb6-a539-557e-9959-11721c546e40",
+          "Active": true,
+          "Name": "MCDU MENU = FMS MENU",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_pwr_dim) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_PWR_DIM)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_pwr_dim) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_pwr_dim) } (L:DH8D_P_FMS1_PWR_DIM) abs -1 * (>L:DH8D_P_FMS1_PWR_DIM)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 26"
+          },
+          "GUID": "aa18618f-db19-5b8c-a2d1-4d6a78154eb0",
+          "Active": true,
+          "Name": "DIM = FMS PWR_DIM",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_list) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_LIST)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_list) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_list) } (L:DH8D_P_FMS1_LIST) abs -1 * (>L:DH8D_P_FMS1_LIST)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 27"
+          },
+          "GUID": "fb1abe39-0552-5cb5-a6bf-553cdfee6b41",
+          "Active": true,
+          "Name": "AIRPORT = FMS LIST",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_prev) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_PREV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_prev) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_prev) } (L:DH8D_P_FMS1_PREV) abs -1 * (>L:DH8D_P_FMS1_PREV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 29"
+          },
+          "GUID": "5cd3bd51-7440-52a1-a6d7-544eede68184",
+          "Active": true,
+          "Name": "Pfeil links = FMS PREV",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_next) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_NEXT)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_next) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_next) } (L:DH8D_P_FMS1_NEXT) abs -1 * (>L:DH8D_P_FMS1_NEXT)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 31"
+          },
+          "GUID": "74527fc6-2e77-5f69-9061-09c75d11e257",
+          "Active": true,
+          "Name": "Pfeil rechts = FMS NEXT",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_plus_minus) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_PLUS_MINUS)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_plus_minus) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_plus_minus) } (L:DH8D_P_FMS1_PLUS_MINUS) abs -1 * (>L:DH8D_P_FMS1_PLUS_MINUS)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 44"
+          },
+          "GUID": "3f048159-93ad-592f-81f6-33a0b6767228",
+          "Active": true,
+          "Name": "+/- = FMS PLUS_MINUS",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_plus_minus) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_PLUS_MINUS)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_plus_minus) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_plus_minus) } (L:DH8D_P_FMS1_PLUS_MINUS) abs -1 * (>L:DH8D_P_FMS1_PLUS_MINUS)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 71"
+          },
+          "GUID": "ae8c32a9-9a22-5077-8657-93a706e5719b",
+          "Active": true,
+          "Name": "/ = FMS PLUS_MINUS",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_enter) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_ENTER)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_enter) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_enter) } (L:DH8D_P_FMS1_ENTER) abs -1 * (>L:DH8D_P_FMS1_ENTER)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 73"
+          },
+          "GUID": "734c3956-defb-59fd-882c-f8c89891ae99",
+          "Active": true,
+          "Name": "OVFY = FMS ENTER",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_back) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_BACK)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_back) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_back) } (L:DH8D_P_FMS1_BACK) abs -1 * (>L:DH8D_P_FMS1_BACK)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 74"
+          },
+          "GUID": "9c43ea32-dfa6-5a51-b69d-1bbc052b6afb",
+          "Active": true,
+          "Name": "CLR = FMS BACK",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_1) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_1) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_1) } (L:DH8D_P_FMS1_KEY_1) abs -1 * (>L:DH8D_P_FMS1_KEY_1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 33"
+          },
+          "GUID": "2dd41a68-3c0e-5fb7-9595-33c6e80e884e",
+          "Active": true,
+          "Name": "1 = FMS KEY_1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_2) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_2)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_2) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_2) } (L:DH8D_P_FMS1_KEY_2) abs -1 * (>L:DH8D_P_FMS1_KEY_2)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 34"
+          },
+          "GUID": "c14d5cca-5b64-5d13-9516-ef52578d67d5",
+          "Active": true,
+          "Name": "2 = FMS KEY_2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_3) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_3)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_3) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_3) } (L:DH8D_P_FMS1_KEY_3) abs -1 * (>L:DH8D_P_FMS1_KEY_3)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 35"
+          },
+          "GUID": "b2d13f01-bee3-5a3a-b5ee-5b09bb6fb74d",
+          "Active": true,
+          "Name": "3 = FMS KEY_3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_4) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_4)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_4) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_4) } (L:DH8D_P_FMS1_KEY_4) abs -1 * (>L:DH8D_P_FMS1_KEY_4)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 36"
+          },
+          "GUID": "1c09eed6-1bb2-5638-85ca-eb45cebfc746",
+          "Active": true,
+          "Name": "4 = FMS KEY_4",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_5) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_5)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_5) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_5) } (L:DH8D_P_FMS1_KEY_5) abs -1 * (>L:DH8D_P_FMS1_KEY_5)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 37"
+          },
+          "GUID": "a76355a5-fd4d-52d6-afa2-04f704a965bf",
+          "Active": true,
+          "Name": "5 = FMS KEY_5",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_6) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_6)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_6) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_6) } (L:DH8D_P_FMS1_KEY_6) abs -1 * (>L:DH8D_P_FMS1_KEY_6)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 38"
+          },
+          "GUID": "07ce0bff-5883-5e61-81f1-4f5363ef68ae",
+          "Active": true,
+          "Name": "6 = FMS KEY_6",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_7) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_7)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_7) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_7) } (L:DH8D_P_FMS1_KEY_7) abs -1 * (>L:DH8D_P_FMS1_KEY_7)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 39"
+          },
+          "GUID": "93ab7ef5-0766-5eee-a07c-e7e572446a32",
+          "Active": true,
+          "Name": "7 = FMS KEY_7",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_8) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_8)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_8) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_8) } (L:DH8D_P_FMS1_KEY_8) abs -1 * (>L:DH8D_P_FMS1_KEY_8)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 40"
+          },
+          "GUID": "4b528283-9b33-5e1f-a725-deae0a4b3154",
+          "Active": true,
+          "Name": "8 = FMS KEY_8",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_9) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_9)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_9) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_9) } (L:DH8D_P_FMS1_KEY_9) abs -1 * (>L:DH8D_P_FMS1_KEY_9)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 41"
+          },
+          "GUID": "d29d5c5f-0d88-5ab4-b8aa-978310dcfacc",
+          "Active": true,
+          "Name": "9 = FMS KEY_9",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_0) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_0)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_0) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_0) } (L:DH8D_P_FMS1_KEY_0) abs -1 * (>L:DH8D_P_FMS1_KEY_0)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 43"
+          },
+          "GUID": "d4b4e81e-fd27-5413-91a0-9fe675ac003a",
+          "Active": true,
+          "Name": "0 = FMS KEY_0",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_A) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_A)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_A) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_A) } (L:DH8D_P_FMS1_KEY_A) abs -1 * (>L:DH8D_P_FMS1_KEY_A)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 45"
+          },
+          "GUID": "30e6153e-a0fd-56e8-8c8f-566dc205c88b",
+          "Active": true,
+          "Name": "A = FMS KEY_A",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_B) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_B)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_B) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_B) } (L:DH8D_P_FMS1_KEY_B) abs -1 * (>L:DH8D_P_FMS1_KEY_B)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 46"
+          },
+          "GUID": "82b27e57-0b42-5c2d-b229-d17bf2dd5c3c",
+          "Active": true,
+          "Name": "B = FMS KEY_B",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_C) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_C)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_C) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_C) } (L:DH8D_P_FMS1_KEY_C) abs -1 * (>L:DH8D_P_FMS1_KEY_C)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 47"
+          },
+          "GUID": "a4e5ff30-d8e3-5769-b6d7-0a35fcb658a6",
+          "Active": true,
+          "Name": "C = FMS KEY_C",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_D) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_D)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_D) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_D) } (L:DH8D_P_FMS1_KEY_D) abs -1 * (>L:DH8D_P_FMS1_KEY_D)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 48"
+          },
+          "GUID": "a7b406eb-2597-5bc8-95b5-77674d90b989",
+          "Active": true,
+          "Name": "D = FMS KEY_D",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_E) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_E)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_E) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_E) } (L:DH8D_P_FMS1_KEY_E) abs -1 * (>L:DH8D_P_FMS1_KEY_E)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 49"
+          },
+          "GUID": "15755051-806a-5835-acca-c7cff5c605d5",
+          "Active": true,
+          "Name": "E = FMS KEY_E",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_F) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_F)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_F) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_F) } (L:DH8D_P_FMS1_KEY_F) abs -1 * (>L:DH8D_P_FMS1_KEY_F)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 50"
+          },
+          "GUID": "b24ed2ad-fc2f-579e-84f6-bfa2cfd7ea98",
+          "Active": true,
+          "Name": "F = FMS KEY_F",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_G) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_G)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_G) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_G) } (L:DH8D_P_FMS1_KEY_G) abs -1 * (>L:DH8D_P_FMS1_KEY_G)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 51"
+          },
+          "GUID": "1b1a9f16-1765-5839-abc9-6a15972ddd1e",
+          "Active": true,
+          "Name": "G = FMS KEY_G",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_H) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_H)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_H) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_H) } (L:DH8D_P_FMS1_KEY_H) abs -1 * (>L:DH8D_P_FMS1_KEY_H)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 52"
+          },
+          "GUID": "7037a2eb-4529-52e0-b60a-2beb22ad0ae0",
+          "Active": true,
+          "Name": "H = FMS KEY_H",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_I) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_I)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_I) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_I) } (L:DH8D_P_FMS1_KEY_I) abs -1 * (>L:DH8D_P_FMS1_KEY_I)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 53"
+          },
+          "GUID": "6a03d8dc-9fbf-56b4-ba9e-e424b6a6e673",
+          "Active": true,
+          "Name": "I = FMS KEY_I",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_J) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_J)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_J) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_J) } (L:DH8D_P_FMS1_KEY_J) abs -1 * (>L:DH8D_P_FMS1_KEY_J)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 54"
+          },
+          "GUID": "918938eb-caaf-5f6b-a9fb-c14f16147fb4",
+          "Active": true,
+          "Name": "J = FMS KEY_J",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_K) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_K)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_K) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_K) } (L:DH8D_P_FMS1_KEY_K) abs -1 * (>L:DH8D_P_FMS1_KEY_K)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 55"
+          },
+          "GUID": "33d04e1b-3cdd-55b3-99b1-1385fa2dd8da",
+          "Active": true,
+          "Name": "K = FMS KEY_K",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_L) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_L)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_L) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_L) } (L:DH8D_P_FMS1_KEY_L) abs -1 * (>L:DH8D_P_FMS1_KEY_L)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 56"
+          },
+          "GUID": "1f270b13-4e4a-5351-ab53-9c84870c0028",
+          "Active": true,
+          "Name": "L = FMS KEY_L",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_M) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_M)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_M) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_M) } (L:DH8D_P_FMS1_KEY_M) abs -1 * (>L:DH8D_P_FMS1_KEY_M)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 57"
+          },
+          "GUID": "3605c16a-11a5-574e-ae56-ab78e20254a5",
+          "Active": true,
+          "Name": "M = FMS KEY_M",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_N) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_N)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_N) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_N) } (L:DH8D_P_FMS1_KEY_N) abs -1 * (>L:DH8D_P_FMS1_KEY_N)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 58"
+          },
+          "GUID": "07182a1c-694a-5632-a7f8-9d390600cba5",
+          "Active": true,
+          "Name": "N = FMS KEY_N",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_O) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_O)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_O) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_O) } (L:DH8D_P_FMS1_KEY_O) abs -1 * (>L:DH8D_P_FMS1_KEY_O)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 59"
+          },
+          "GUID": "eabb4d38-10f8-524a-8ef3-21bcb0e637cf",
+          "Active": true,
+          "Name": "O = FMS KEY_O",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_P) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_P)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_P) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_P) } (L:DH8D_P_FMS1_KEY_P) abs -1 * (>L:DH8D_P_FMS1_KEY_P)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 60"
+          },
+          "GUID": "6ed3906d-caf5-5e74-b4be-d833001c9b72",
+          "Active": true,
+          "Name": "P = FMS KEY_P",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_Q) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_Q)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_Q) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_Q) } (L:DH8D_P_FMS1_KEY_Q) abs -1 * (>L:DH8D_P_FMS1_KEY_Q)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 61"
+          },
+          "GUID": "48cedc5d-47a6-5b7f-99ed-5afbe900cec9",
+          "Active": true,
+          "Name": "Q = FMS KEY_Q",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_R) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_R)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_R) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_R) } (L:DH8D_P_FMS1_KEY_R) abs -1 * (>L:DH8D_P_FMS1_KEY_R)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 62"
+          },
+          "GUID": "b34d64b6-892d-5380-a150-62408787a82b",
+          "Active": true,
+          "Name": "R = FMS KEY_R",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_S) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_S)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_S) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_S) } (L:DH8D_P_FMS1_KEY_S) abs -1 * (>L:DH8D_P_FMS1_KEY_S)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 63"
+          },
+          "GUID": "056d88b8-c940-5c3b-b7dd-8bbe4e250ecf",
+          "Active": true,
+          "Name": "S = FMS KEY_S",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_T) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_T)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_T) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_T) } (L:DH8D_P_FMS1_KEY_T) abs -1 * (>L:DH8D_P_FMS1_KEY_T)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 64"
+          },
+          "GUID": "dea60bd0-53dd-5e74-98e4-44568d22b7b2",
+          "Active": true,
+          "Name": "T = FMS KEY_T",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_U) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_U)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_U) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_U) } (L:DH8D_P_FMS1_KEY_U) abs -1 * (>L:DH8D_P_FMS1_KEY_U)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 65"
+          },
+          "GUID": "0825f3a1-b384-5cdd-8753-936439cbf48d",
+          "Active": true,
+          "Name": "U = FMS KEY_U",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_V) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_V)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_V) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_V) } (L:DH8D_P_FMS1_KEY_V) abs -1 * (>L:DH8D_P_FMS1_KEY_V)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 66"
+          },
+          "GUID": "92ebaa60-86be-5b8f-aec3-a42b82459e46",
+          "Active": true,
+          "Name": "V = FMS KEY_V",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_W) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_W)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_W) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_W) } (L:DH8D_P_FMS1_KEY_W) abs -1 * (>L:DH8D_P_FMS1_KEY_W)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 67"
+          },
+          "GUID": "ca518e2f-d4ae-536b-8f4d-7f9c01901801",
+          "Active": true,
+          "Name": "W = FMS KEY_W",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_X) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_X)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_X) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_X) } (L:DH8D_P_FMS1_KEY_X) abs -1 * (>L:DH8D_P_FMS1_KEY_X)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 68"
+          },
+          "GUID": "2f6702a0-c2d6-5fd8-bde8-857cd9d3f5ff",
+          "Active": true,
+          "Name": "X = FMS KEY_X",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_Y) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_Y)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_Y) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_Y) } (L:DH8D_P_FMS1_KEY_Y) abs -1 * (>L:DH8D_P_FMS1_KEY_Y)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 69"
+          },
+          "GUID": "99bfd19e-e69e-5ba4-82a9-08cdc237b848",
+          "Active": true,
+          "Name": "Y = FMS KEY_Y",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8C_dh8_custom_fms_key_Z) (E:ABSOLUTE TIME, seconds) (>L:DH8D_P_FMS1_KEY_Z)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "(L:DH8C_dh8_custom_fms_key_Z) 0 > if{ -1 (>L:DH8C_dh8_custom_fms_key_Z) } (L:DH8D_P_FMS1_KEY_Z) abs -1 * (>L:DH8D_P_FMS1_KEY_Z)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 70"
+          },
+          "GUID": "cde72d53-58f4-5354-87b6-12a349a9e0f4",
+          "Active": true,
+          "Name": "Z = FMS KEY_Z",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_INFO_PAGE) 2 + 3 % (>L:MF_DH8D_INFO_PAGE)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 30"
+          },
+          "GUID": "3dce242a-827a-5f0c-8520-b78d4bbac127",
+          "Active": true,
+          "Name": "Pfeil hoch = Infoseite zurueck",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_INFO_PAGE) 1 + 3 % (>L:MF_DH8D_INFO_PAGE)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 32"
+          },
+          "GUID": "46d9461e-dd1a-52bd-ac13-52a77c797bc5",
+          "Active": true,
+          "Name": "Pfeil runter = Infoseite weiter",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 MCDU CAPTAIN",
+            "Serial": "JS-WINCTRL-32-MCDU-CAPTAIN-0001"
+          }
+        }
+      ]
+    }
+  ],
+  "Sim": "msfs",
+  "Aircraft": [],
+  "Features": {
+    "FSUIPC": false,
+    "ProSim": false
+  },
+  "_version": "0.11"
+}

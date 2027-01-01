@@ -1,0 +1,239 @@
+# Erzeugt von tools/build_profiles.py - nicht von Hand aendern.
+vars:
+  - name: "AIRSPEED INDICATED"
+    unit: knots
+    label: "AIRSPEED INDICATED"
+  - name: "AUTOPILOT ALTITUDE LOCK VAR"
+    unit: feet
+    label: "AUTOPILOT ALTITUDE LOCK VAR"
+  - name: "AUTOPILOT HEADING LOCK DIR"
+    unit: degrees
+    label: "AUTOPILOT HEADING LOCK DIR"
+  - name: "NAV OBS:1"
+    unit: degrees
+    label: "NAV OBS:1"
+  - name: "NAV OBS:2"
+    unit: degrees
+    label: "NAV OBS:2"
+  - name: "VERTICAL SPEED"
+    unit: feet per minute
+    label: "VERTICAL SPEED"
+  - name: "L:DH8D_AFCS_CPL"
+    unit: number
+    label: "DH8D_AFCS_CPL"
+  - name: "L:DH8D_ALT_SEL_INC"
+    unit: number
+    label: "DH8D_ALT_SEL_INC"
+  - name: "L:DH8D_AP_DISC1"
+    unit: number
+    label: "DH8D_AP_DISC1"
+  - name: "L:DH8D_AP_ENGAGED"
+    unit: number
+    label: "DH8D_AP_ENGAGED"
+  - name: "L:DH8D_BARO1_INC"
+    unit: number
+    label: "DH8D_BARO1_INC"
+  - name: "L:DH8D_BARO1_PUSH"
+    unit: number
+    label: "DH8D_BARO1_PUSH"
+  - name: "L:DH8D_BARO2_INC"
+    unit: number
+    label: "DH8D_BARO2_INC"
+  - name: "L:DH8D_BARO2_PUSH"
+    unit: number
+    label: "DH8D_BARO2_PUSH"
+  - name: "L:DH8D_BARO_HPA1"
+    unit: number
+    label: "DH8D_BARO_HPA1"
+  - name: "L:DH8D_BARO_HPA2"
+    unit: number
+    label: "DH8D_BARO_HPA2"
+  - name: "L:DH8D_BARO_IN1"
+    unit: number
+    label: "DH8D_BARO_IN1"
+  - name: "L:DH8D_BARO_IN2"
+    unit: number
+    label: "DH8D_BARO_IN2"
+  - name: "L:DH8D_BARO_STD1"
+    unit: number
+    label: "DH8D_BARO_STD1"
+  - name: "L:DH8D_BARO_STD2"
+    unit: number
+    label: "DH8D_BARO_STD2"
+  - name: "L:DH8D_CRS1_INC"
+    unit: number
+    label: "DH8D_CRS1_INC"
+  - name: "L:DH8D_CRS1_PUSH"
+    unit: number
+    label: "DH8D_CRS1_PUSH"
+  - name: "L:DH8D_CRS2_INC"
+    unit: number
+    label: "DH8D_CRS2_INC"
+  - name: "L:DH8D_CRS2_PUSH"
+    unit: number
+    label: "DH8D_CRS2_PUSH"
+  - name: "L:DH8D_EFCP1_BRG1"
+    unit: number
+    label: "DH8D_EFCP1_BRG1"
+  - name: "L:DH8D_EFCP1_BRG2"
+    unit: number
+    label: "DH8D_EFCP1_BRG2"
+  - name: "L:DH8D_EFCP1_DATA"
+    unit: number
+    label: "DH8D_EFCP1_DATA"
+  - name: "L:DH8D_EFCP1_FORMAT"
+    unit: number
+    label: "DH8D_EFCP1_FORMAT"
+  - name: "L:DH8D_EFCP1_RANGE"
+    unit: number
+    label: "DH8D_EFCP1_RANGE"
+  - name: "L:DH8D_EFCP1_TCAS"
+    unit: number
+    label: "DH8D_EFCP1_TCAS"
+  - name: "L:DH8D_EFCP1_WX"
+    unit: number
+    label: "DH8D_EFCP1_WX"
+  - name: "L:DH8D_EFCP2_BRG1"
+    unit: number
+    label: "DH8D_EFCP2_BRG1"
+  - name: "L:DH8D_EFCP2_BRG2"
+    unit: number
+    label: "DH8D_EFCP2_BRG2"
+  - name: "L:DH8D_EFCP2_DATA"
+    unit: number
+    label: "DH8D_EFCP2_DATA"
+  - name: "L:DH8D_EFCP2_FORMAT"
+    unit: number
+    label: "DH8D_EFCP2_FORMAT"
+  - name: "L:DH8D_EFCP2_RANGE"
+    unit: number
+    label: "DH8D_EFCP2_RANGE"
+  - name: "L:DH8D_EFCP2_TCAS"
+    unit: number
+    label: "DH8D_EFCP2_TCAS"
+  - name: "L:DH8D_EFCP2_WX"
+    unit: number
+    label: "DH8D_EFCP2_WX"
+  - name: "L:DH8D_FG_ALT"
+    unit: number
+    label: "DH8D_FG_ALT"
+  - name: "L:DH8D_FG_ALTSEL"
+    unit: number
+    label: "DH8D_FG_ALTSEL"
+  - name: "L:DH8D_FG_AP"
+    unit: number
+    label: "DH8D_FG_AP"
+  - name: "L:DH8D_FG_APPR"
+    unit: number
+    label: "DH8D_FG_APPR"
+  - name: "L:DH8D_FG_BC"
+    unit: number
+    label: "DH8D_FG_BC"
+  - name: "L:DH8D_FG_CPL"
+    unit: number
+    label: "DH8D_FG_CPL"
+  - name: "L:DH8D_FG_HDG"
+    unit: number
+    label: "DH8D_FG_HDG"
+  - name: "L:DH8D_FG_IAS"
+    unit: number
+    label: "DH8D_FG_IAS"
+  - name: "L:DH8D_FG_NAV"
+    unit: number
+    label: "DH8D_FG_NAV"
+  - name: "L:DH8D_FG_STBY"
+    unit: number
+    label: "DH8D_FG_STBY"
+  - name: "L:DH8D_FG_VNAV"
+    unit: number
+    label: "DH8D_FG_VNAV"
+  - name: "L:DH8D_FG_VS"
+    unit: number
+    label: "DH8D_FG_VS"
+  - name: "L:DH8D_FG_YD"
+    unit: number
+    label: "DH8D_FG_YD"
+  - name: "L:DH8D_FMA_LAT"
+    unit: number
+    label: "DH8D_FMA_LAT"
+  - name: "L:DH8D_FMA_LAT_ARM"
+    unit: number
+    label: "DH8D_FMA_LAT_ARM"
+  - name: "L:DH8D_FMA_VERT"
+    unit: number
+    label: "DH8D_FMA_VERT"
+  - name: "L:DH8D_FMA_VERT_ARM"
+    unit: number
+    label: "DH8D_FMA_VERT_ARM"
+  - name: "L:DH8D_HDG_INC"
+    unit: number
+    label: "DH8D_HDG_INC"
+  - name: "L:DH8D_HDG_PUSH"
+    unit: number
+    label: "DH8D_HDG_PUSH"
+  - name: "L:DH8D_LT_FG_HSI_L"
+    unit: number
+    label: "DH8D_LT_FG_HSI_L"
+  - name: "L:DH8D_LT_FG_HSI_R"
+    unit: number
+    label: "DH8D_LT_FG_HSI_R"
+  - name: "L:DH8D_MFD1_DATA"
+    unit: number
+    label: "DH8D_MFD1_DATA"
+  - name: "L:DH8D_MFD1_FMT"
+    unit: number
+    label: "DH8D_MFD1_FMT"
+  - name: "L:DH8D_MFD1_NDILS"
+    unit: number
+    label: "DH8D_MFD1_NDILS"
+  - name: "L:DH8D_MFD1_OVL"
+    unit: number
+    label: "DH8D_MFD1_OVL"
+  - name: "L:DH8D_MFD1_PAGE"
+    unit: number
+    label: "DH8D_MFD1_PAGE"
+  - name: "L:DH8D_MFD2_DATA"
+    unit: number
+    label: "DH8D_MFD2_DATA"
+  - name: "L:DH8D_MFD2_FMT"
+    unit: number
+    label: "DH8D_MFD2_FMT"
+  - name: "L:DH8D_MFD2_NDILS"
+    unit: number
+    label: "DH8D_MFD2_NDILS"
+  - name: "L:DH8D_MFD2_OVL"
+    unit: number
+    label: "DH8D_MFD2_OVL"
+  - name: "L:DH8D_MFD2_PAGE"
+    unit: number
+    label: "DH8D_MFD2_PAGE"
+  - name: "L:DH8D_NAV_SRC1"
+    unit: number
+    label: "DH8D_NAV_SRC1"
+  - name: "L:DH8D_NAV_SRC2"
+    unit: number
+    label: "DH8D_NAV_SRC2"
+  - name: "L:DH8D_PITCH_WHEEL_INC"
+    unit: number
+    label: "DH8D_PITCH_WHEEL_INC"
+  - name: "L:DH8D_P_EFCP1_FORMAT"
+    unit: number
+    label: "DH8D_P_EFCP1_FORMAT"
+  - name: "L:DH8D_P_EFCP2_FORMAT"
+    unit: number
+    label: "DH8D_P_EFCP2_FORMAT"
+  - name: "L:DH8D_TCAS_ON1"
+    unit: number
+    label: "DH8D_TCAS_ON1"
+  - name: "L:DH8D_TCAS_ON2"
+    unit: number
+    label: "DH8D_TCAS_ON2"
+  - name: "L:DH8D_V_L_ESS"
+    unit: number
+    label: "DH8D_V_L_ESS"
+  - name: "L:DH8D_V_R_ESS"
+    unit: number
+    label: "DH8D_V_R_ESS"
+  - name: "L:DH8D_YD_ENGAGED"
+    unit: number
+    label: "DH8D_YD_ENGAGED"

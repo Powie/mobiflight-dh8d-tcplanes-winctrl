@@ -1,0 +1,1217 @@
+{
+  "Name": "DH8D FCU",
+  "ConfigFiles": [
+    {
+      "Label": "FCU",
+      "FileName": null,
+      "ReferenceOnly": false,
+      "EmbedContent": true,
+      "ConfigItems": [
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_VERT) 3 !=",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Speed Dashes On/Off",
+            "Address": "Speed Dashes On/Off",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "502e1532-646c-5c09-bee5-7535ffb0c39f",
+          "Active": true,
+          "Name": "SPD Striche",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(A:AIRSPEED INDICATED, knots) near",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Speed Value",
+            "Address": "Speed Value",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "3b930ad1-54ba-5c41-874d-1c55f6a1b86a",
+          "Active": true,
+          "Name": "SPD Istwert (IAS-Modus)",
+          "Type": "OutputConfigItem",
+          "Preconditions": [
+            {
+              "Type": "config",
+              "Ref": "502e1532-646c-5c09-bee5-7535ffb0c39f",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_VERT) 0 *",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Speed Dot",
+            "Address": "Speed Dot",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "c8e47261-6d32-52d3-bc9e-d66e7dccbfbb",
+          "Active": true,
+          "Name": "SPD Punkt aus",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_VERT) 0 *",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Mach Mode On/Off",
+            "Address": "Mach Mode On/Off",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "b5d530d3-fbaf-5ee2-ac6a-e7ccde45a962",
+          "Active": true,
+          "Name": "MACH aus",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:MF_DH8D_CRS_MODE) 0 == if{ (A:AUTOPILOT HEADING LOCK DIR, degrees) } els{ (L:DH8D_AFCS_CPL) 0 == if{ (L:DH8D_NAV_SRC1) 1 == if{ (A:NAV OBS:2, degrees) } els{ (A:NAV OBS:1, degrees) } } els{ (L:DH8D_NAV_SRC2) 0 == if{ (A:NAV OBS:1, degrees) } els{ (A:NAV OBS:2, degrees) } } } near 360 %",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Heading Value",
+            "Address": "Heading Value",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "20915f38-4fb0-53ee-bb66-365d331d26d0",
+          "Active": true,
+          "Name": "HDG / CRS Wert",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_LAT) 0 *",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Heading Dashes On/Off",
+            "Address": "Heading Dashes On/Off",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "335ab781-d915-513d-885a-baa950f7c28d",
+          "Active": true,
+          "Name": "HDG Striche aus",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_LAT) 10 ==",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Heading Dot",
+            "Address": "Heading Dot",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "b69286d7-c447-5aa7-9a42-dfb64467e6aa",
+          "Active": true,
+          "Name": "HDG Punkt (LNAV)",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:MF_DH8D_CRS_MODE) 10 * 100 +",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "TRK Mode On/Off",
+            "Address": "TRK Mode On/Off",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "84e0346b-e5e7-5f9e-893a-da41126899b6",
+          "Active": true,
+          "Name": "TRK-Label (Kursbetrieb)",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(A:AUTOPILOT ALTITUDE LOCK VAR, feet) 100 / near 100 *",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Altitude Value",
+            "Address": "Altitude Value",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "89ffb2c5-e6c5-588e-bf1d-4ee20658f05b",
+          "Active": true,
+          "Name": "ALT Wert",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_VERT_ARM) 1 & 0 != (L:DH8D_FMA_VERT) 6 == or",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "Altitude Dot",
+            "Address": "Altitude Dot",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "955ea663-0a21-5bfd-ae54-8e7989834f76",
+          "Active": true,
+          "Name": "ALT Punkt (ALT SEL)",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_VERT) 4 !=",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "VS Dashes On/Off",
+            "Address": "VS Dashes On/Off",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "47c5abcd-1fe6-594f-b490-df6b25b97241",
+          "Active": true,
+          "Name": "V/S Striche",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(A:VERTICAL SPEED, feet per minute) 100 / near 100 *",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "VS Value",
+            "Address": "VS Value",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "d048068c-4338-58e0-8a66-eae7f67bef58",
+          "Active": true,
+          "Name": "V/S Istwert (VS-Modus)",
+          "Type": "OutputConfigItem",
+          "Preconditions": [
+            {
+              "Type": "config",
+              "Ref": "47c5abcd-1fe6-594f-b490-df6b25b97241",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_V_L_ESS) 18 > (L:DH8D_V_R_ESS) 18 > or 100 *",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "LCD Percentage",
+            "Address": "LCD Percentage",
+            "Lines": [],
+            "Type": "LcdDisplay"
+          },
+          "GUID": "698335e7-0971-53ab-8e13-901a0ce1c3e9",
+          "Active": true,
+          "Name": "LCD Helligkeit",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_AP_ENGAGED)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "AP1",
+            "Pin": "AP1",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "GUID": "27524af0-8fd4-51bf-91cb-7ff98c8a22db",
+          "Active": true,
+          "Name": "LED AP",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_AFCS_CPL)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "AP2",
+            "Pin": "AP2",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "GUID": "786ea40b-a16f-59df-94a1-8bd3c15f32a1",
+          "Active": true,
+          "Name": "LED HSI SEL rechts",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_YD_ENGAGED)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "ATHR",
+            "Pin": "ATHR",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "GUID": "4ecad9f0-7756-57bb-a5e1-24bf52441706",
+          "Active": true,
+          "Name": "LED YD",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_LAT) 5 == (L:DH8D_FMA_LAT) 6 == or (L:DH8D_FMA_LAT) 8 == or (L:DH8D_FMA_LAT) 10 == or (L:DH8D_FMA_LAT_ARM) 5 == (L:DH8D_FMA_LAT_ARM) 8 == or or",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "LOC",
+            "Pin": "LOC",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "GUID": "d7004179-67b3-57c3-8f1c-f67367df2400",
+          "Active": true,
+          "Name": "LED NAV",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_LAT) 7 == (L:DH8D_FMA_LAT) 12 == or (L:DH8D_FMA_LAT_ARM) 7 == or (L:DH8D_FMA_VERT) 7 == or (L:DH8D_FMA_VERT_ARM) 2 & 0 != or",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "APPR",
+            "Pin": "APPR",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "GUID": "e59699f5-e0b1-594f-bceb-1bb2a27e2528",
+          "Active": true,
+          "Name": "LED APPR",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:DH8D_FMA_LAT) 9 == (L:DH8D_FMA_LAT_ARM) 9 == or",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "EXPED",
+            "Pin": "EXPED",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "GUID": "9b23c5e8-2a5b-5dc0-b502-3d628888cfe5",
+          "Active": true,
+          "Name": "LED BC",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_STBY) ! (>L:DH8D_FG_STBY)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 1"
+          },
+          "GUID": "b71dcf58-5297-51a2-95ab-21c1197b4345",
+          "Active": true,
+          "Name": "SPD/MACH = STBY",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_NAV) ! (>L:DH8D_FG_NAV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 2"
+          },
+          "GUID": "fbfe5a3d-b30a-5bb1-b2a1-445adcf30519",
+          "Active": true,
+          "Name": "LOC = NAV",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_CRS_MODE) ! (>L:MF_DH8D_CRS_MODE)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 3"
+          },
+          "GUID": "5da539fb-1ce7-5a79-9e1f-57ffce0ed128",
+          "Active": true,
+          "Name": "HDG/TRK = Knopf HDG <-> CRS",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_AP) ! (>L:DH8D_FG_AP)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 4"
+          },
+          "GUID": "75f65a1f-04e8-5ffa-9839-a07c4a188376",
+          "Active": true,
+          "Name": "AP1 = AP",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_CPL) ! (>L:DH8D_FG_CPL)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 5"
+          },
+          "GUID": "b6ea46b3-513f-5828-88e7-eed0cc4050ae",
+          "Active": true,
+          "Name": "AP2 = HSI SEL",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_YD) ! (>L:DH8D_FG_YD)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 6"
+          },
+          "GUID": "a8ed0cf4-8715-572d-88d2-dd6019620282",
+          "Active": true,
+          "Name": "A/THR = YD",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_BC) ! (>L:DH8D_FG_BC)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 7"
+          },
+          "GUID": "4bc2c2ca-4fb6-5599-8849-d71affdc8cf7",
+          "Active": true,
+          "Name": "EXPED = BC",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8D_AP_DISC1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "0 (>L:DH8D_AP_DISC1)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 8"
+          },
+          "GUID": "c59a9eab-b9cd-576c-851d-e6b4c0d8c3a7",
+          "Active": true,
+          "Name": "METRIC = AP DISC",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_APPR) ! (>L:DH8D_FG_APPR)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 9"
+          },
+          "GUID": "1cdf62c5-4c71-5b4b-931d-3eee5e8b4b39",
+          "Active": true,
+          "Name": "APPR = APPR",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FMA_VERT) 3 == if{ (L:DH8D_PITCH_WHEEL_INC) 1 - (>L:DH8D_PITCH_WHEEL_INC) }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 10"
+          },
+          "GUID": "d5563f21-bd44-5e2d-95c6-196c0db4c935",
+          "Active": true,
+          "Name": "SPD -",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FMA_VERT) 3 == if{ (L:DH8D_PITCH_WHEEL_INC) 1 + (>L:DH8D_PITCH_WHEEL_INC) }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 11"
+          },
+          "GUID": "5ed1d429-d4b4-5693-9269-99b74ccafd48",
+          "Active": true,
+          "Name": "SPD +",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_IAS) ! (>L:DH8D_FG_IAS)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 13"
+          },
+          "GUID": "d48a9be7-8a4c-5ef3-b785-e65deb90b8f8",
+          "Active": true,
+          "Name": "SPD ziehen = IAS",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_CRS_MODE) 0 == if{ (L:DH8D_HDG_INC) 1 - (>L:DH8D_HDG_INC) } els{ (L:DH8D_AFCS_CPL) 0 == if{ (L:DH8D_CRS1_INC) 1 - (>L:DH8D_CRS1_INC) } els{ (L:DH8D_CRS2_INC) 1 - (>L:DH8D_CRS2_INC) } }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 14"
+          },
+          "GUID": "589c698c-7466-582e-9abf-ba7edb2b238f",
+          "Active": true,
+          "Name": "HDG/CRS -",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_CRS_MODE) 0 == if{ (L:DH8D_HDG_INC) 1 + (>L:DH8D_HDG_INC) } els{ (L:DH8D_AFCS_CPL) 0 == if{ (L:DH8D_CRS1_INC) 1 + (>L:DH8D_CRS1_INC) } els{ (L:DH8D_CRS2_INC) 1 + (>L:DH8D_CRS2_INC) } }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 15"
+          },
+          "GUID": "2977e01a-c702-5e86-8d21-ed45fd1f415d",
+          "Active": true,
+          "Name": "HDG/CRS +",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_CRS_MODE) 0 == if{ 1 (>L:DH8D_HDG_PUSH) } els{ (L:DH8D_AFCS_CPL) 0 == if{ 1 (>L:DH8D_CRS1_PUSH) } els{ 1 (>L:DH8D_CRS2_PUSH) } }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 16"
+          },
+          "GUID": "a9c789ad-030e-5465-941e-6442f1204081",
+          "Active": true,
+          "Name": "HDG/CRS druecken = Sync",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_HDG) ! (>L:DH8D_FG_HDG)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 17"
+          },
+          "GUID": "0b41bc44-75ed-5277-b9c8-3d457072a79e",
+          "Active": true,
+          "Name": "HDG ziehen = HDG",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_ALT_1000) 0 == if{ (L:DH8D_ALT_SEL_INC) 1 - (>L:DH8D_ALT_SEL_INC) } els{ (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 100 / near 10 / ceil 1 - 1000 * 0 max (>K:AP_ALT_VAR_SET_ENGLISH) }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 18"
+          },
+          "GUID": "adeca70c-6b56-5d04-acfa-d716fd774b2d",
+          "Active": true,
+          "Name": "ALT -",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:MF_DH8D_ALT_1000) 0 == if{ (L:DH8D_ALT_SEL_INC) 1 + (>L:DH8D_ALT_SEL_INC) } els{ (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 100 / near 10 / flr 1 + 1000 * 27000 min (>K:AP_ALT_VAR_SET_ENGLISH) }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 19"
+          },
+          "GUID": "3681c0b8-455b-58ba-8159-3f3cc366604f",
+          "Active": true,
+          "Name": "ALT +",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8D_FG_VNAV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "0 (>L:DH8D_FG_VNAV)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 20"
+          },
+          "GUID": "658593c7-6611-59a9-abe0-531735185744",
+          "Active": true,
+          "Name": "ALT druecken = VNAV",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:DH8D_FG_ALTSEL)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "0 (>L:DH8D_FG_ALTSEL)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 21"
+          },
+          "GUID": "97d47c5d-9ddf-53c6-aceb-0a5c6e691ecd",
+          "Active": true,
+          "Name": "ALT ziehen = ALT SEL",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "0 (>L:MF_DH8D_ALT_1000)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 26"
+          },
+          "GUID": "18188a6d-0630-5456-b7bc-9282f153f2fa",
+          "Active": true,
+          "Name": "ALT Ring 100",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "1 (>L:MF_DH8D_ALT_1000)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 27"
+          },
+          "GUID": "77f722ab-c443-5fd0-b53f-f7e768a65432",
+          "Active": true,
+          "Name": "ALT Ring 1000",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FMA_VERT) 3 != if{ (L:DH8D_PITCH_WHEEL_INC) 1 + (>L:DH8D_PITCH_WHEEL_INC) }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 22"
+          },
+          "GUID": "e1b358b5-7e79-59e2-b598-948de08387ee",
+          "Active": true,
+          "Name": "V/S -",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FMA_VERT) 3 != if{ (L:DH8D_PITCH_WHEEL_INC) 1 - (>L:DH8D_PITCH_WHEEL_INC) }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 23"
+          },
+          "GUID": "e6ebc452-bfc5-55f1-8b3d-0aafbee1decb",
+          "Active": true,
+          "Name": "V/S +",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_ALT) ! (>L:DH8D_FG_ALT)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 24"
+          },
+          "GUID": "df5d100e-85c7-56e1-8120-ec483865aafb",
+          "Active": true,
+          "Name": "V/S druecken = ALT",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "(L:DH8D_FG_VS) ! (>L:DH8D_FG_VS)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "Button 25"
+          },
+          "GUID": "c475da75-4b1f-50a1-ab2e-3d2a94fbcea5",
+          "Active": true,
+          "Name": "V/S ziehen = VS",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "WINCTRL 32 FCU",
+            "Serial": "JS-WINCTRL-32-FCU-0001"
+          }
+        }
+      ]
+    }
+  ],
+  "Sim": "msfs",
+  "Aircraft": [],
+  "Features": {
+    "FSUIPC": false,
+    "ProSim": false
+  },
+  "_version": "0.11"
+}
