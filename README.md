@@ -4,6 +4,8 @@
 
 Profile für die [DH8D-fs](https://github.com/tcplanes/DH8D-fs), erstellt nach dem Quelltext von RC-12.3.
 
+**Version 0.9.0** ([Änderungen](CHANGELOG.md))
+
 > **Stand:** gebaut und gegen den Quelltext geprüft. Der vollständige Test am Gerät und im Flug steht noch aus, siehe [Testliste](#testliste).
 
 | Gerät | Datei |
