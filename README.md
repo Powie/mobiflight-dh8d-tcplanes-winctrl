@@ -28,6 +28,10 @@ SimAppPro sollte die FCU nicht gleichzeitig ansteuern.
 
 ![Tastenbelegung](media/mapping.png)
 
+Vom Cockpit aus gesehen:
+
+![Bedienteile im Cockpit und die passenden WinCtrl-Tasten](media/cockpit.png)
+
 ## FCU
 
 | Bedienung | Funktion im Flugzeug | LED / Anzeige |
