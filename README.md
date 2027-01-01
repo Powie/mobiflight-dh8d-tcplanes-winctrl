@@ -1,5 +1,7 @@
 # DH8D-fs (tcplanes): MobiFlight-Profile für WinCtrl / WinWing FCU, EFIS und MCDU
 
+![Titelbild](media/cover.png)
+
 Profile für die [DH8D-fs](https://github.com/tcplanes/DH8D-fs), erstellt nach dem Quelltext von RC-12.3.
 
 > **Stand:** gebaut und gegen den Quelltext geprüft. Der vollständige Test am Gerät und im Flug steht noch aus, siehe [Testliste](#testliste).
@@ -21,6 +23,10 @@ Profile für die [DH8D-fs](https://github.com/tcplanes/DH8D-fs), erstellt nach d
 1. Flugzeug laden, Strom einschalten, in MobiFlight *Run* drücken.
 
 SimAppPro sollte die FCU nicht gleichzeitig ansteuern.
+
+## Belegung auf einen Blick
+
+![Tastenbelegung](media/mapping.png)
 
 ## FCU
 

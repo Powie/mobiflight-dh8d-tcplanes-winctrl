@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mapping</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:1920px;height:1080px;overflow:hidden;color:#fff;font-family:Bahnschrift,"Segoe UI",sans-serif;
+ background:linear-gradient(#0b1430 0,#1b2f57 48%,#5d4458 82%,#a5664f 100%);padding:44px 60px 0}
+header{display:flex;align-items:baseline;gap:26px;height:76px}
+h1{margin:0;font-size:56px;font-weight:700;letter-spacing:-.5px}
+header span{font-size:25px;color:#c9d5e8}
+header em{margin-left:auto;font-style:normal;font-size:25px}
+b,.f{color:#ffb340}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+section{height:908px;border-radius:14px;padding:16px 20px 0;background:linear-gradient(#3c4a58,#26313b);border:2px solid #7f92a3;box-shadow:0 14px 30px #0008}
+h2{margin:0 0 7px;font-size:30px;font-weight:700}
+h2 small{font-size:19px;font-weight:400;color:#c9d5e8;margin-left:10px}
+h3{margin:9px 0 5px;font-size:16px;font-weight:600;letter-spacing:3px;color:#aebdcd}
+.r{display:grid;grid-template-columns:182px 1fr;gap:14px;align-items:center;height:var(--h)}
+.k{height:calc(var(--h) - 7px);display:flex;align-items:center;justify-content:center;border-radius:6px;background:linear-gradient(#2b3138,#14181c);border:1.5px solid #0b0e11;font-size:18px;white-space:nowrap}
+.f{font-size:20.5px;font-weight:600;white-space:nowrap}
+.f i{font-style:normal;font-weight:400;color:#dbe4ef;font-size:18px}
+</style></head><body>
+<header><h1>Key mapping</h1><span>MobiFlight profile for the tcplanes DH8D-fs (Dash 8 Q400)</span><em>WinCtrl key <b>→ Dash 8 function</b></em></header>
+<main></main>
+<script>
+// [Taste, Funktion, Zusatz]; muss zur Tabelle in README.md passen
+const D = [
+ ['FCU', '', 38.5, {
+  BUTTONS: [['AP1', 'AP'], ['AP2', 'HSI SEL', 'light = right side'], ['A/THR', 'YD'], ['LOC', 'NAV', 'VOR, LOC, LNAV'], ['APPR', 'APPR'], ['EXPED', 'BC'],
+   ['SPD/MACH', 'STBY', 'clears all modes'], ['METRIC', 'AP DISC'], ['HDG/TRK', 'Knob: HDG or CRS']],
+  KNOBS: [['SPD turn', 'Speed', 'in IAS mode'], ['SPD pull', 'IAS'], ['HDG turn', 'Heading or course'], ['HDG push', 'Sync', 'CRS: direct to station'], ['HDG pull', 'HDG'],
+   ['ALT turn', 'Altitude', '100 / 1000 ft'], ['ALT push', 'VNAV'], ['ALT pull', 'ALT SEL'], ['V/S turn', 'Pitch wheel'], ['V/S push', 'ALT', 'altitude hold'], ['V/S pull', 'VS']] }],
+ ['EFIS', 'left and right', 38.5, {
+  BUTTONS: [['FD', 'Couple this side'], ['LS', 'FORMAT', 'hold 1 s = ILS'], ['CSTR', 'WX / TERR'], ['WPT', 'TCAS'], ['VOR.D NDB ARPT', 'DATA', 'navaids / airports']],
+  'MODE KNOB': [['LS', 'MFD: PFD'], ['VOR', 'MFD: ENG'], ['NAV', 'MFD: map 360°'], ['ARC', 'MFD: map ARC'], ['PLAN', 'MFD: SYS']],
+  'RANGE, BEARING, BARO': [['10 to 160', '10 to 160 NM'], ['320', '240 NM'], ['NAV 1 / NAV 2', 'Bearing 1 / 2', 'VOR, OFF, ADF'], ['Baro turn', 'QNH'], ['Baro pull / push', 'STD / QNH'], ['inHg / hPa', 'Baro unit']] }],
+ ['MCDU', 'keys for FMS 1', 38.5, {
+  PAGES: [['DIR', 'DTO'], ['PROG', 'NAV'], ['PERF', 'PERF'], ['DATA', 'DATA'], ['F-PLN', 'FPL'], ['RAD NAV', 'TUNE'], ['FUEL PRED', 'FUEL'], ['SEC F-PLN', 'VNAV'],
+   ['ATC COMM', 'MSG'], ['MCDU MENU', 'MENU'], ['AIRPORT', 'LIST']],
+  ENTRY: [['LSK 1 to 5', 'LSK 1 to 5'], ['OVFY', 'ENTER'], ['CLR', 'BACK'], ['Left / Right', 'PREV / NEXT'], ['Up / Down', 'Info page', 'on the MCDU'], ['+/-  and  /', '+/-'], ['DIM', 'ON/OFF DIM'], ['A to Z, 0 to 9', 'as labelled']] }],
+];
+document.querySelector('main').innerHTML = D.map(([t, s, h, g]) => `<section style="--h:${h}px"><h2>${t}<small>${s}</small></h2>` +
+ Object.entries(g).map(([n, rows]) => `<h3>${n}</h3>` + rows.map(([k, f, x]) => `<div class="r"><div class="k">${k}</div><div class="f">${f}${x ? ` <i>${x}</i>` : ''}</div></div>`).join('')).join('') + '</section>').join('');
+</script></body></html>
